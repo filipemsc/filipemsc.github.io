@@ -2,6 +2,26 @@
 # image: "images/publications/nome-da-capa.jpg"
 # image_alt: "Capa da publicação"
 
+- title: "Para onde vai o Pix? Características das emendas individuais por transferência especial"
+  href: "https://repositorio.ipea.gov.br/entities/book/1eba7f05-dff5-44dc-949d-947f2ccaa2b3"
+  authors: "Em: Emendas parlamentares em políticas sociais"
+  venue: "Capítulo de livro"
+  year: 2026
+  section: "Publicações"
+  categories: ["Saúde"]
+  subthemes: ["Emendas parlamentares"]
+  image: 'images/publications/cap2-emendas.jpg'
+
+- title: "Prioriza SUS : diagnóstico e propostas para o aperfeiçoamento da assistência farmacêutica"
+  href: "https://repositorio.ipea.gov.br/entities/publication/89e46046-8a0c-4b8d-8dd6-d125751806a8"
+  authors: "com Fabiola Vieira, Karen Costa, Elton Chaves,  Sergio Piola, Liliane Bernardes, Tony  Bezerra, Bernarde, Heber Dobis, Alessandro Casalecchi"
+  venue: "Texto para discussão - Ipea"
+  year: 2026
+  section: "Publicações"
+  categories: ["Saúde"]
+  subthemes: ["Assistência farmacêutica"]
+  image: 'images/publications/td3209.jpg'
+
 - title: "Outras formas de inserção das pessoas trans no mercado de trabalho : microempreendedorismo individual e serviço público"
   href: "https://repositorio.ipea.gov.br/entities/publication/ac8fe62b-886d-4476-afaa-25db440b0276"
   authors: "com Alberto Filho e Felipe Pateo"
@@ -15,7 +35,7 @@
 - title: "Repasses federais por emendas parlamentares: reconfiguração do financiamento municipal da saúde?"
   href: https://repositorio.ipea.gov.br/entities/publication/ed33506b-26ee-4f03-ae3d-e5927c820ed8
   authors: "com Fabiola Vieira"
-  venue: "Ipea"
+  venue: "Texto para discussão - Ipea"
   year: 2026
   section: "Publicações"
   categories: ["Saúde"]
@@ -90,7 +110,7 @@
   year: 2024
   section: "Publicações"
   categories: ["Saúde", "Violência e criminalidade"]
-  subthemes: ["Revisão de Literatura"]
+  subthemes: ["Revisão de literatura"]
   image: 'images/publications/wd-covid.jpg'
 
 - title: "The spatial association between drugs and urban violence: an analysis for the Metropolitan Region of Recife, Brazil"
@@ -185,7 +205,7 @@
   venue: "Texto para discussão - Ipea"
   year: 2025
   section: "Outros"
-  categories: []
+  categories: ["Saúde"]
   subthemes: ["Emendas parlamentares"]
   image: 'images/publications/td3150.jpg'
 
@@ -205,7 +225,7 @@
   venue: "Texto para discussão - Ipea"
   year: 2025
   section: "Outros"
-  categories: []
+  categories: ["Outros"]
   subthemes: ["LGBTQIA+"]
   image: 'images/publications/td3169.jpg'
 
@@ -215,6 +235,6 @@
   venue: "Texto para discussão - Ipea"
   year: 2025
   section: "Outros"
-  categories: []
+  categories: ["Outros"]
   subthemes: ["LGBTQIA+"]
   image: 'images/publications/td3172.jpg'

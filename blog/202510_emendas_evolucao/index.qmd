@@ -16,6 +16,7 @@ As emendas parlamentares – propostas de alteração do orçamento anual feitas
 Nos últimos anos, porém, uma série de mudanças constitucionais – aliada a decisões do Supremo Tribunal Federal (STF) – alterou esse cenário, instituindo a execução obrigatória de determinadas emendas e impactando a dinâmica entre Executivo e Legislativo no processo orçamentário. Este artigo analisa em detalhe a evolução normativa das emendas parlamentares federais no Brasil, destacando os principais marcos legais e julgados do STF que influenciaram sua aplicação, bem como as consequências dessas mudanças para o equilíbrio de poder entre os dois Poderes.
 
 ## Linha do tempo
+
 ```{=html}
 <style>
 :root { --tl-line:#dee2e6; --tl-dot:#0d6efd; --tl-muted:#6c757d; --tl-pad-left:1.75rem; --tl-spine-left:.6rem; --year-bg:#f8f9fa; }
@@ -33,125 +34,122 @@ Nos últimos anos, porém, uma série de mudanças constitucionais – aliada a 
 .timeline .card-body > *:first-child{ margin-top: 0; }
 .timeline .card-body > *:last-child{ margin-bottom: 0; }
 </style>
-``` 
+```
 
-::: {.timeline}
-
-::: {.event}
+::::::::::::::::::::::::::::::::: timeline
+::::: event
 [1988]{.date}
 
-::: {.card}
-::: {.card-body}
-Emendas ao PLOA/LOA admitidas, sem execução impositiva. 
+:::: card
+::: card-body
+Emendas ao PLOA/LOA admitidas, sem execução impositiva.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2014]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
 Por força da **Lei de Diretrizes Orçamentárias de 2014**, houve a criação da obrigatoriedade de execução das EP individuais (RP 6) no limite de 1,2% da RCL prevista vinculando metade à saúde nesse ano.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2015]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
 A **Emenda Constitucional nº 86/2015** torna obrigatória a execução das EP individuais (RP 6) no limite de 1,2% da RCL prevista vinculando metade a ações e serviços públicos de saúde, passando a valer para todos os anos seguintes.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2016]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
 Por força da **Lei de Diretrizes Orçamentárias de 2016**, foi determinada a obrigatoriedade de execução empenho e o pagamento das emendas de bancada em limite correspondente a 0,6% da receita corrente líquida realizada no exercício de 2015.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2017]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
 Por força da **Lei de Diretrizes Orçamentárias de 2017**, foi determinada a obrigatoriedade de execução empenho e o pagamento das emendas de bancada em limite correspondente a 0,6% da receita corrente líquida realizada no exercício de 2016.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2018]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
 Por força da **Lei de Diretrizes Orçamentárias de 2018**, foi determinada a obrigatoriedade de execução empenho e o pagamento das emendas de bancada, sem fixação de limite.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2019]{.date}
 
-::: {.card}
-::: {.card-body}
-- A **Emenda Constitucional nº 100/2019** estende a obrigatoriedade de execução para as emendas parlamentares de bancada (RP 7).
-- A **Emenda Constitucional nº 105/2019** cria a modalidade de emenda individual por transferência especial (“emendas pix”).
-- A **Lei nº 13.957/2019** cria os resultados primários das emendas parlamentares de comissão (RP 8) e de relator-geral (RP 9).
+:::: card
+::: card-body
+-   A **Emenda Constitucional nº 100/2019** estende a obrigatoriedade de execução para as emendas parlamentares de bancada (RP 7).
+-   A **Emenda Constitucional nº 105/2019** cria a modalidade de emenda individual por transferência especial (“emendas pix”).
+-   A **Lei nº 13.957/2019** cria os resultados primários das emendas parlamentares de comissão (RP 8) e de relator-geral (RP 9).
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2022]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
+-   A **Emenda Constitucional nº 126/2022** modifica o limite das emendas parlamentares individuais obrigatórias para **2% da RCL do ano anterior**.
 
-- A **Emenda Constitucional nº 126/2022** modifica o limite das emendas parlamentares individuais obrigatórias para **2% da RCL do ano anterior**.
+-   No contexto da **Arguição de Descumprimento de Preceito Fundamental (ADPF) 854**, o Supremo Tribunal Federal (STF) determina que as emendas de relator só poderão ser usadas para recompor o Orçamento.
+:::
+::::
+:::::
 
-- No contexto da **Arguição de Descumprimento de Preceito Fundamental (ADPF) 854**, o Supremo Tribunal Federal (STF) determina que as emendas de relator só poderão ser usadas para recompor o Orçamento.
-:::
-:::
-:::
-
-::: {.event}
+::::: event
 [2023]{.date}
 
-::: {.card}
-::: {.card-body}
-- Diante da proibição das emendas de relator, ministérios editam portarias para executar o montante que havia sido separado para essas despesas como **despesas discricionárias**.
+:::: card
+::: card-body
+-   Diante da proibição das emendas de relator, ministérios editam portarias para executar o montante que havia sido separado para essas despesas como **despesas discricionárias**.
 :::
-:::
-:::
+::::
+:::::
 
-::: {.event}
+::::: event
 [2024]{.date}
 
-::: {.card}
-::: {.card-body}
+:::: card
+::: card-body
 No contexto da **ADPF 854**, o STF determina:
 
-- O esclarecimento acerca de quais deputados e senadores fizeram solicitações de recursos via emenda de relator em 2020 e 2021 (STF, 2024c).
+-   O esclarecimento acerca de quais deputados e senadores fizeram solicitações de recursos via emenda de relator em 2020 e 2021 (STF, 2024c).
 
-- Que as emendas de bancada e relator somente sejam executadas mediante **prévia transparência e rastreabilidade** (STF, 2024d).
+-   Que as emendas de bancada e relator somente sejam executadas mediante **prévia transparência e rastreabilidade** (STF, 2024d).
 
-- Que as organizações não governamentais (ONGs) e demais entidades do terceiro setor informem, em seus portais na internet, os valores recebidos oriundos de EPs (STF, 2024d).
+-   Que as organizações não governamentais (ONGs) e demais entidades do terceiro setor informem, em seus portais na internet, os valores recebidos oriundos de EPs (STF, 2024d).
 
-- Que a liberação das emendas realizadas via transferência especial (“emendas Pix”) seja obrigatoriamente precedida de **apresentação e aprovação prévia de plano de trabalho** (STF, 2024a).
+-   Que a liberação das emendas realizadas via transferência especial (“emendas Pix”) seja obrigatoriamente precedida de **apresentação e aprovação prévia de plano de trabalho** (STF, 2024a).
 
-- Que a execução das emendas de saúde seja expressamente referida nos Planos Anuais de Saúde (PAS) e nos Relatórios Anuais de Gestão (RAG), que são instrumentos de planejamento e prestação de contas do SUS obrigatórios a todos os entes (STF, 2024a).
+-   Que a execução das emendas de saúde seja expressamente referida nos Planos Anuais de Saúde (PAS) e nos Relatórios Anuais de Gestão (RAG), que são instrumentos de planejamento e prestação de contas do SUS obrigatórios a todos os entes (STF, 2024a).
 
-- Que a movimentação dos recursos de EPs de saúde seja realizada em contas específicas por tipo de emenda [@brasilEmendaConstitucionalNo2019] 
+-   Que a movimentação dos recursos de EPs de saúde seja realizada em contas específicas por tipo de emenda [@brasilEmendaConstitucionalNo2019]
 :::
-:::
-:::
-
-:::
+::::
+:::::
+:::::::::::::::::::::::::::::::::
