@@ -30,6 +30,9 @@
   section: "Publicações"
   categories: ["Mercado de trabalho"]
   subthemes: ["LGBTQIA+"]
+  coverage:
+    - label: "Folha de São Paulo"
+      href: "https://www1.folha.uol.com.br/mercado/2026/09/falta-de-regra-especifica-pode-dificultar-aposentadoria-de-pessoas-trans.shtml"
   image: 'images/publications/bmt81.jpg'
   
 - title: "Repasses federais por emendas parlamentares: reconfiguração do financiamento municipal da saúde?"
@@ -84,8 +87,11 @@
       href: "https://www.opovo.com.br/noticias/economia/2025/10/22/amp/pessoas-trans-ganham-32-menos-no-mercado-formal-diz-ipea.html"
     - label: "IstoÉ Dinheiro"
       href: "https://istoedinheiro.com.br/pessoas-trans-recebem-menos-trabalho-formal"
-    - label: "Folha de São Paulo"
+    - label: "Folha de São Paulo [1]"
       href: "https://www1.folha.uol.com.br/amp/mercado/2026/02/tst-cria-cotas-para-mulheres-trans-em-vagas-de-empresas-prestadoras-de-servicos.shtml"
+    - label: "Folha de São Paulo [2]"
+      href: "https://www1.folha.uol.com.br/mercado/2026/09/falta-de-regra-especifica-pode-dificultar-aposentadoria-de-pessoas-trans.shtml"
+
   image: 'images/publications/bmt80.jpg'
 
 - title: "Pesquisa Assistência Farmacêutica no SUS: gasto em medicamentos judicializados de estados e municípios participantes (2019-2023)"
