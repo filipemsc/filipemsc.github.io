@@ -2,6 +2,24 @@
 # image: "images/publications/nome-da-capa.jpg"
 # image_alt: "Capa da publicação"
 
+- title: "Alocação de recursos federais por emendas parlamentares ao SUS: uma problematização necessária"
+  href: "https://repositorio.ipea.gov.br/entities/book/b74ce678-569e-485c-911f-2025110e47b8"
+  authors: "com Fabiola Vieira, Luciana Lima, João Gabriel Leal, André Silva e Sérgio Piola"
+  venue: "Síntese de Evidências - Ipea, ENSP e Fiocruz"
+  year: 2026
+  section: "Publicações"
+  categories: ["Saúde"]
+  subthemes: ["Emendas parlamentares"]
+
+- title: "A mortalidade da população em situação de rua no Brasil nos números do Cadastro Único e do Sistema Nacional de Informações de Registro Civil"
+  href: "https://lojahucitec.com.br/produto/trilhas-de-cuidado-nas-ruas-concepcoes-teoricas-e-praticas-de-cuidado-com-populacao-em-situacao-de-rua-elyne-montenegro-engstrom-mirna-barros-teixeira-leticia-vieira-lourenco-orgs/"
+  authors: "com Marco Natalino, Thiago Almeida, Felipe Duplat, Wellington Souza e Pedro Pinheiro. Em: Trilhas de cuidado nas ruas"
+  venue: "Capítulo de livro"
+  year: 2026
+  section: "Publicações"
+  categories: ["Saúde"]
+  subthemes: ["População em situação de rua"]
+
 - title: "Para onde vai o Pix? Características das emendas individuais por transferência especial"
   href: "https://repositorio.ipea.gov.br/entities/book/1eba7f05-dff5-44dc-949d-947f2ccaa2b3"
   authors: "Em: Emendas parlamentares em políticas sociais"
