@@ -10,6 +10,7 @@
   section: "Publicações"
   categories: ["Saúde"]
   subthemes: ["Emendas parlamentares"]
+  image: 'images/publications/sintese-emendas-sus.jpg'
 
 - title: "A mortalidade da população em situação de rua no Brasil nos números do Cadastro Único e do Sistema Nacional de Informações de Registro Civil"
   href: "https://lojahucitec.com.br/produto/trilhas-de-cuidado-nas-ruas-concepcoes-teoricas-e-praticas-de-cuidado-com-populacao-em-situacao-de-rua-elyne-montenegro-engstrom-mirna-barros-teixeira-leticia-vieira-lourenco-orgs/"
@@ -19,6 +20,7 @@
   section: "Publicações"
   categories: ["Saúde"]
   subthemes: ["População em situação de rua"]
+  image: 'images/publications/trilhas-cuidado-ruas.jpg'
 
 - title: "Para onde vai o Pix? Características das emendas individuais por transferência especial"
   href: "https://repositorio.ipea.gov.br/entities/book/1eba7f05-dff5-44dc-949d-947f2ccaa2b3"
