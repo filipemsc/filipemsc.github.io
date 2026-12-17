@@ -10,6 +10,9 @@
   section: "Publicações"
   categories: ["Saúde"]
   subthemes: ["Emendas parlamentares"]
+  coverage:
+    - label: "Abrasco / Outra Saúde"
+      href: "https://abrasco.org.br/abrasco-e-outra-saude-um-retrato-do-sus-financiado-por-emendas/"
   image: 'images/publications/sintese-emendas-sus.jpg'
 
 - title: "A mortalidade da população em situação de rua no Brasil nos números do Cadastro Único e do Sistema Nacional de Informações de Registro Civil"
